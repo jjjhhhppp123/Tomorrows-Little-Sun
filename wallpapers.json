@@ -3,22 +3,29 @@
     "url": "https://drive.google.com/file/d/1Fj2c_0abPhDmAeZdoA8e7MFqXuilzG7D/view?usp=sharing"
   },
   "tags": {
-    "all":      { "jp": "すべて",      "tw": "全部",      "en": "All" },
-    "sunlight": { "jp": "#陽だまり",   "tw": "#暖陽",     "en": "#Sunlight" },
-    "corner":   { "jp": "#街角",       "tw": "#街角",     "en": "#StreetCorner" },
-    "postbox":  { "jp": "#ポスト",     "tw": "#郵筒",     "en": "#Postbox" },
-    "stroll":   { "jp": "#お散歩",     "tw": "#散步",     "en": "#Stroll" },
-    "cat":      { "jp": "#猫",         "tw": "#貓咪",     "en": "#Cat" },
-    "petshop":  { "jp": "#お店先",     "tw": "#小店",     "en": "#Shopfront" },
-    "cafe":     { "jp": "#カフェ",     "tw": "#咖啡廳",   "en": "#Cafe" },
-    "lunch":    { "jp": "#ランチ",     "tw": "#午間時光", "en": "#Lunchtime" }
+    "all":       { "jp": "すべて",         "tw": "全部",     "en": "All" },
+    "sunlight":  { "jp": "#陽だまり",      "tw": "#暖陽",     "en": "#Sunlight" },
+    "morning":   { "jp": "#朝",            "tw": "#早晨",     "en": "#Morning" },
+    "afternoon": { "jp": "#午後",          "tw": "#午後",     "en": "#Afternoon" },
+    "corner":    { "jp": "#街角",          "tw": "#街角",     "en": "#StreetCorner" },
+    "stroll":    { "jp": "#お散歩",        "tw": "#散步",     "en": "#Stroll" },
+    "daily":     { "jp": "#日常",          "tw": "#日常",     "en": "#DailyLife" },
+    "food":      { "jp": "#ごはん・おやつ", "tw": "#美食點心", "en": "#FoodAndSweets" },
+    "cafe":      { "jp": "#カフェ",        "tw": "#咖啡廳",   "en": "#Cafe" },
+    "lunch":     { "jp": "#ランチ",        "tw": "#午間時光", "en": "#Lunchtime" },
+    "postbox":   { "jp": "#ポスト",        "tw": "#郵筒",     "en": "#Postbox" },
+    "cat":       { "jp": "#猫",            "tw": "#貓咪",     "en": "#Cat" },
+    "petshop":   { "jp": "#お店先",        "tw": "#小店",     "en": "#Shopfront" },
+    "seaside":   { "jp": "#海辺",          "tw": "#海邊",     "en": "#Seaside" },
+    "station":   { "jp": "#駅",            "tw": "#車站",     "en": "#Station" },
+    "cycling":   { "jp": "#サイクリング",  "tw": "#單車",     "en": "#Cycling" }
   },
   "wallpapers": [
     {
       "id": "S1",
       "url": "https://drive.google.com/file/d/1RwCjKRu1G5Rwvf94nLqyORE_9KA6a8Ao/view?usp=sharing",
       "downloadName": "01_街角の陽だまり.png",
-      "tags": ["sunlight", "corner"],
+      "tags": ["sunlight", "corner", "afternoon"],
       "title": {
         "jp": "街角の陽だまり",
         "tw": "街角的暖陽",
@@ -76,6 +83,150 @@
         "jp": "レンガ造りのカフェと赤い自転車、振り返る笑顔が輝くランチタイム",
         "tw": "溫暖磚牆咖啡廳與紅色單車旁，回眸微笑的金黃色午間時光",
         "en": "Looking back with a bright smile beside a brick cafe during lunchtime"
+      }
+    },
+    {
+      "id": "S5",
+      "url": "https://drive.google.com/file/d/1pM6EOD13YrhQ0JH9cFMJM4uqou3_P1hX/view?usp=sharing",
+      "downloadName": "05_木製ベンチで待つひととき.png",
+      "tags": ["stroll", "sunlight", "daily"],
+      "title": {
+        "jp": "木製ベンチで待つひととき",
+        "tw": "在木製長椅等候的片刻",
+        "en": "A Moment Waiting on a Wooden Bench"
+      },
+      "desc": {
+        "jp": "温もりのある木製ベンチに腰掛け、ゆったりと誰かを待つ穏やかなひととき",
+        "tw": "坐在溫暖的木製長椅上，悠閒靜靜等候的溫柔片刻",
+        "en": "Sitting on a warm wooden bench, peacefully waiting for a gentle moment"
+      }
+    },
+    {
+      "id": "S6",
+      "url": "https://drive.google.com/file/d/1O1EFjiqmhhYG-mXVk8uPNliclRxzLVbH/view?usp=sharing",
+      "downloadName": "06_海辺の食べ物探しスポット.png",
+      "tags": ["seaside", "food", "stroll"],
+      "title": {
+        "jp": "海辺の食べ物探しスポット",
+        "tw": "海邊的美食探索小站",
+        "en": "Seaside Food Discovery Spot"
+      },
+      "desc": {
+        "jp": "潮風を感じながら、海辺でおいしい食べ物を探して歩くわくわくの時間",
+        "tw": "吹著海風，在海邊尋找美味小吃的愜意探索時光",
+        "en": "Feeling the sea breeze while wandering by the coast in search of tasty treats"
+      }
+    },
+    {
+      "id": "S7",
+      "url": "https://drive.google.com/file/d/1kesVbzNbCk0mzVjBYB16JFLJkyDhLyxm/view?usp=sharing",
+      "downloadName": "07_午後、遠くを眺めるロボットフィギュア.png",
+      "tags": ["afternoon", "daily", "sunlight"],
+      "title": {
+        "jp": "午後、遠くを眺めるロボットフィギュア",
+        "tw": "午後，遠望的機器人公仔",
+        "en": "Robot Figure Gazing Afar in the Afternoon"
+      },
+      "desc": {
+        "jp": "柔らかな午後の光の中、じっと遠くを見つめる小さなロボットフィギュアの風景",
+        "tw": "在柔和的午後陽光裡，靜靜望向遠方的小小機器人公仔風景",
+        "en": "A small robot figure quietly gazing into the distance bathed in soft afternoon light"
+      }
+    },
+    {
+      "id": "S8",
+      "url": "https://drive.google.com/file/d/1TgytgXgWPj0QdBo5ubC7CBABD25vD3-V/view?usp=sharing",
+      "downloadName": "08_昼下がりにこっそり楽しむいちごケーキ.png",
+      "tags": ["afternoon", "food", "cafe"],
+      "title": {
+        "jp": "昼下がりにこっそり楽しむいちごケーキ",
+        "tw": "午後悄悄享用的草莓蛋糕",
+        "en": "Secret Strawberry Cake in the Afternoon"
+      },
+      "desc": {
+        "jp": "のんびりとした昼下がり、甘いショートケーキをこっそり味わう幸せな時間",
+        "tw": "悠閒的午後時光，悄悄品嚐香甜草莓蛋糕的幸福瞬間",
+        "en": "A sweet and happy afternoon moment secretly enjoying a slice of strawberry cake"
+      }
+    },
+    {
+      "id": "S9",
+      "url": "https://drive.google.com/file/d/1glKYm9IN5dmrIVEifZtbyQL0CUSfsKC_/view?usp=sharing",
+      "downloadName": "09_朝のカラフルな参考書.png",
+      "tags": ["morning", "daily", "sunlight"],
+      "title": {
+        "jp": "朝のカラフルな参考書",
+        "tw": "早晨的繽紛參考書",
+        "en": "Colorful Study Books in the Morning"
+      },
+      "desc": {
+        "jp": "爽やかな朝の光が差し込む机の上、カラフルな参考書と始まる新しい一日",
+        "tw": "清爽晨光灑落書桌，與繽紛參考書一同展開嶄新的一天",
+        "en": "A fresh morning starting at a sunlit desk lined with colorful study books"
+      }
+    },
+    {
+      "id": "S10",
+      "url": "https://drive.google.com/file/d/1e0oaycdyElRY-v9EPH_OusFeEyHlC0p7/view?usp=sharing",
+      "downloadName": "10_お昼の手作り塩むすび（具入り）.png",
+      "tags": ["lunch", "food", "daily"],
+      "title": {
+        "jp": "お昼の手作り塩むすび（具入り）",
+        "tw": "午餐的手作包餡鹽飯糰",
+        "en": "Homemade Stuffed Salt Rice Ball for Lunch"
+      },
+      "desc": {
+        "jp": "心のこもった具入りの手作り塩むすびで、ほっと一息つくお昼休み",
+        "tw": "品嚐飽含心意的手作包餡鹽飯糰，放鬆小憩的午休時光",
+        "en": "Taking a comforting lunch break with a warm, homemade stuffed salt onigiri"
+      }
+    },
+    {
+      "id": "S11",
+      "url": "https://drive.google.com/file/d/1RRgMnX4q_I2X8MwZZqa7vEG9PUfHpT21/view?usp=sharing",
+      "downloadName": "11_朝の静かな商店街の歩道橋.png",
+      "tags": ["morning", "corner", "stroll"],
+      "title": {
+        "jp": "朝の静かな商店街の歩道橋",
+        "tw": "早晨寧靜商店街的天橋",
+        "en": "Quiet Morning Shopping Street Overpass"
+      },
+      "desc": {
+        "jp": "まだ人通りの少ない朝の商店街、澄んだ空気の中で見渡す歩道橋の景色",
+        "tw": "人潮尚未湧現的清晨商店街，在清澈空氣中眺望天橋的靜謐風景",
+        "en": "Overlooking a quiet shopping street from the pedestrian bridge in crisp morning air"
+      }
+    },
+    {
+      "id": "S12",
+      "url": "https://drive.google.com/file/d/1_I6h-VWDSR9nS7E_BNLFtlrtXAKJp_VL/view?usp=sharing",
+      "downloadName": "12_午後の風が心地よく吹き抜ける駅の通路.png",
+      "tags": ["afternoon", "station", "stroll"],
+      "title": {
+        "jp": "午後の風が心地よく吹き抜ける駅の通路",
+        "tw": "午後微風輕拂而過的車站通道",
+        "en": "Breezy Afternoon Station Walkway"
+      },
+      "desc": {
+        "jp": "爽やかな午後の風がそっと通り抜ける、光と影が美しい駅の連絡通路",
+        "tw": "舒爽的午後微風輕輕吹拂，光影交織的車站通道",
+        "en": "A sunlit station walkway where a pleasant afternoon breeze gently passes through"
+      }
+    },
+    {
+      "id": "S13",
+      "url": "https://drive.google.com/file/d/1goZm7nxye4gKwWEcHdecB9yCDoZGqRtJ/view?usp=sharing",
+      "downloadName": "13_早朝の郊外のサイクリングロード沿いの池.png",
+      "tags": ["morning", "cycling", "sunlight"],
+      "title": {
+        "jp": "早朝の郊外のサイクリングロード沿いの池",
+        "tw": "清晨郊外單車道旁的池塘",
+        "en": "Early Morning Pond Along the Suburban Bike Path"
+      },
+      "desc": {
+        "jp": "朝日にきらめく水面、郊外のサイクリングロード沿いに広がる静かな池の風景",
+        "tw": "晨光在水面閃耀，沿著郊外自行車道展開的靜謐池塘景色",
+        "en": "A tranquil pond shimmering in the early morning sun along a suburban cycling path"
       }
     }
   ]
